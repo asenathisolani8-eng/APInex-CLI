@@ -1,7 +1,7 @@
 {
   "name": "apinex-cli",
-  "version": "1.0.8",
-  "description": "Zero-config autonomous terminal AI coding assistant & Unix CLI for APInex (OAuth 2.0 + PKCE, interactive TUI, native agent tools, crypto billing, Unix pipes)",
+  "version": "1.0.10",
+  "description": "AI coding agent for your terminal: inspect code, edit files, and run tests through APInex, with browser sign-in, an interactive TUI, and Unix pipes.",
   "homepage": "https://apinex.bond/cli",
   "repository": {
     "type": "git",
@@ -20,8 +20,16 @@
   "files": [
     "bin",
     "src",
-    "assets",
+    "assets/apinex-mascot-animation.gif",
+    "assets/apinex-mascot.svg",
+    "assets/cli-demo.svg",
+    "assets/social-preview.png",
+    "assets/social-preview.svg",
     "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "docs",
     "LICENSE"
   ],
   "engines": {
@@ -29,7 +37,7 @@
   },
   "scripts": {
     "start": "node ./bin/apinex.mjs",
-    "test": "node --check ./bin/apinex.mjs && node --check ./src/index.mjs && node --test ./tests/*.test.mjs"
+    "test": "node --check ./bin/apinex.mjs && node --check ./src/index.mjs && node --check ./src/security.mjs && node --check ./src/policy.mjs && node --test"
   },
   "keywords": [
     "apinex",
